@@ -1,0 +1,88 @@
+[
+  {
+    "id": "1",
+    "name": "د. أحمد ناصر",
+    "specialization": "مستشار مهني",
+    "rating": 4.9,
+    "experienceYears": 8,
+    "pricePerHour": 30.0,
+    "availableSlots": [
+      "2025-10-14 10:00",
+      "2025-10-14 14:00",
+      "2025-10-15 09:00",
+      "2025-10-15 15:00",
+      "2025-10-16 11:00"
+    ],
+    "imageUrl": "https://via.placeholder.com/200/0052CC/FFFFFF?text=Ahmad",
+    "bio": "خبير في التطوير المهني والتخطيط الوظيفي مع أكثر من 8 سنوات من الخبرة في مساعدة الباحثين عن عمل على تحقيق أهدافهم المهنية.",
+    "totalConsultations": 250
+  },
+  {
+    "id": "2",
+    "name": "سارة علي",
+    "specialization": "خبيرة موارد بشرية",
+    "rating": 4.7,
+    "experienceYears": 6,
+    "pricePerHour": 25.0,
+    "availableSlots": [
+      "2025-10-14 13:00",
+      "2025-10-16 10:00",
+      "2025-10-16 16:00",
+      "2025-10-17 14:00"
+    ],
+    "imageUrl": "https://via.placeholder.com/200/36B37E/FFFFFF?text=Sara",
+    "bio": "متخصصة في استراتيجيات التوظيف وإدارة المواهب، تساعد المرشحين على تحسين سيرهم الذاتية وأداء المقابلات.",
+    "totalConsultations": 180
+  },
+  {
+    "id": "3",
+    "name": "محمد حسن",
+    "specialization": "مدرب تطوير ذاتي",
+    "rating": 4.8,
+    "experienceYears": 10,
+    "pricePerHour": 35.0,
+    "availableSlots": [
+      "2025-10-14 11:00",
+      "2025-10-15 13:00",
+      "2025-10-17 10:00",
+      "2025-10-17 15:00"
+    ],
+    "imageUrl": "https://via.placeholder.com/200/FF5630/FFFFFF?text=Mohamed",
+    "bio": "مدرب معتمد في التطوير الذاتي والقيادة، يركز على بناء المهارات الشخصية والمهنية للنجاح الوظيفي.",
+    "totalConsultations": 320
+  },
+  {
+    "id": "4",
+    "name": "فاطمة أحمد",
+    "specialization": "مستشارة تقنية",
+    "rating": 4.6,
+    "experienceYears": 5,
+    "pricePerHour": 28.0,
+    "availableSlots": [
+      "2025-10-15 10:00",
+      "2025-10-15 14:00",
+      "2025-10-16 09:00",
+      "2025-10-18 11:00"
+    ],
+    "imageUrl": "https://via.placeholder.com/200/00B8D9/FFFFFF?text=Fatima",
+    "bio": "متخصصة في التوجيه المهني للمجالات التقنية، تساعد المطورين والمهندسين على التقدم في مسيرتهم المهنية.",
+    "totalConsultations": 150
+  },
+  {
+    "id": "5",
+    "name": "خالد محمود",
+    "specialization": "مستشار ريادة أعمال",
+    "rating": 4.9,
+    "experienceYears": 12,
+    "pricePerHour": 40.0,
+    "availableSlots": [
+      "2025-10-14 15:00",
+      "2025-10-16 13:00",
+      "2025-10-17 09:00",
+      "2025-10-18 14:00"
+    ],
+    "imageUrl": "https://via.placeholder.com/200/FFAB00/FFFFFF?text=Khaled",
+    "bio": "رائد أعمال ومستشار استراتيجي، يساعد الأفراد على بدء مشاريعهم الخاصة والانتقال من الوظيفة إلى ريادة الأعمال.",
+    "totalConsultations": 400
+  }
+]

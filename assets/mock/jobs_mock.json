@@ -1,0 +1,189 @@
+{
+  "data": [
+    {
+      "id": "1",
+      "title": "مطور Flutter متقدم",
+      "description": "نبحث عن مطور Flutter ذو خبرة للانضمام إلى فريقنا المتنامي. ستكون مسؤولاً عن تطوير تطبيقات الهاتف المحمول عالية الجودة باستخدام Flutter.",
+      "requirements": [
+        "خبرة 3+ سنوات في تطوير Flutter",
+        "إتقان Dart و Flutter SDK",
+        "خبرة في State Management (BLoC, Provider, Riverpod)",
+        "معرفة بـ Clean Architecture",
+        "خبرة في REST APIs و GraphQL",
+        "إجادة اللغة الإنجليزية"
+      ],
+      "location": "الرياض، السعودية",
+      "salary": "15,000 - 20,000 ريال",
+      "company_name": "شركة التقنية المتقدمة",
+      "company_logo": "https://via.placeholder.com/100",
+      "posted_at": "2025-10-01T10:00:00Z",
+      "is_active": true,
+      "employment_type": "full-time",
+      "experience_level": "senior",
+      "skills": ["Flutter", "Dart", "BLoC", "Firebase", "REST API"],
+      "applicants_count": 45
+    },
+    {
+      "id": "2",
+      "title": "مصمم UI/UX",
+      "description": "نحن نبحث عن مصمم UI/UX مبدع للعمل على تصميم تطبيقات الهاتف المحمول والويب. يجب أن يكون لديك حس فني عالي وخبرة في أدوات التصميم الحديثة.",
+      "requirements": [
+        "خبرة 2+ سنوات في تصميم UI/UX",
+        "إتقان Figma و Adobe XD",
+        "معرفة بمبادئ Material Design",
+        "القدرة على إنشاء Wireframes و Prototypes",
+        "فهم جيد لـ User Experience"
+      ],
+      "location": "جدة، السعودية",
+      "salary": "10,000 - 15,000 ريال",
+      "company_name": "استوديو الإبداع الرقمي",
+      "company_logo": "https://via.placeholder.com/100",
+      "posted_at": "2025-10-03T14:30:00Z",
+      "is_active": true,
+      "employment_type": "full-time",
+      "experience_level": "mid",
+      "skills": ["Figma", "Adobe XD", "UI Design", "UX Design", "Prototyping"],
+      "applicants_count": 32
+    },
+    {
+      "id": "3",
+      "title": "مطور Backend - Node.js",
+      "description": "نحتاج إلى مطور Backend محترف للعمل على تطوير وصيانة APIs باستخدام Node.js و Express. ستعمل مع فريق متعدد التخصصات لبناء حلول قابلة للتوسع.",
+      "requirements": [
+        "خبرة 3+ سنوات في Node.js",
+        "إتقان Express.js و NestJS",
+        "خبرة في MongoDB و PostgreSQL",
+        "معرفة بـ Microservices Architecture",
+        "خبرة في Docker و Kubernetes",
+        "فهم جيد لـ Security Best Practices"
+      ],
+      "location": "الدمام، السعودية",
+      "salary": "12,000 - 18,000 ريال",
+      "company_name": "شركة الحلول السحابية",
+      "company_logo": "https://via.placeholder.com/100",
+      "posted_at": "2025-10-05T09:15:00Z",
+      "is_active": true,
+      "employment_type": "full-time",
+      "experience_level": "senior",
+      "skills": ["Node.js", "Express", "MongoDB", "Docker", "REST API"],
+      "applicants_count": 28
+    },
+    {
+      "id": "4",
+      "title": "مدير مشاريع تقنية",
+      "description": "نبحث عن مدير مشاريع تقنية ذو خبرة لقيادة فريق التطوير وإدارة المشاريع من البداية إلى النهاية. يجب أن يكون لديك خلفية تقنية قوية ومهارات قيادية ممتازة.",
+      "requirements": [
+        "خبرة 5+ سنوات في إدارة المشاريع التقنية",
+        "شهادة PMP أو Scrum Master",
+        "خبرة في Agile و Scrum",
+        "مهارات تواصل وقيادة ممتازة",
+        "خلفية تقنية في تطوير البرمجيات"
+      ],
+      "location": "الرياض، السعودية",
+      "salary": "20,000 - 25,000 ريال",
+      "company_name": "مجموعة التقنية الذكية",
+      "company_logo": "https://via.placeholder.com/100",
+      "posted_at": "2025-10-07T11:00:00Z",
+      "is_active": true,
+      "employment_type": "full-time",
+      "experience_level": "senior",
+      "skills": ["Project Management", "Agile", "Scrum", "Leadership", "JIRA"],
+      "applicants_count": 18
+    },
+    {
+      "id": "5",
+      "title": "مطور React Native",
+      "description": "انضم إلى فريقنا كمطور React Native لبناء تطبيقات الهاتف المحمول متعددة المنصات. نحن نبحث عن شخص شغوف بالتكنولوجيا ولديه خبرة في React و React Native.",
+      "requirements": [
+        "خبرة 2+ سنوات في React Native",
+        "إتقان JavaScript و TypeScript",
+        "خبرة في Redux أو MobX",
+        "معرفة بـ Native Modules",
+        "خبرة في تكامل APIs"
+      ],
+      "location": "عن بُعد",
+      "salary": "8,000 - 12,000 ريال",
+      "company_name": "شركة التطبيقات الذكية",
+      "company_logo": "https://via.placeholder.com/100",
+      "posted_at": "2025-10-08T16:45:00Z",
+      "is_active": true,
+      "employment_type": "remote",
+      "experience_level": "mid",
+      "skills": ["React Native", "JavaScript", "TypeScript", "Redux", "REST API"],
+      "applicants_count": 52
+    },
+    {
+      "id": "6",
+      "title": "محلل بيانات",
+      "description": "نحتاج إلى محلل بيانات للعمل على تحليل البيانات الضخمة واستخراج رؤى قيمة لدعم اتخاذ القرارات. يجب أن يكون لديك خبرة في أدوات التحليل والإحصاء.",
+      "requirements": [
+        "خبرة 2+ سنوات في تحليل البيانات",
+        "إتقان SQL و Python",
+        "خبرة في Power BI أو Tableau",
+        "معرفة بـ Machine Learning أساسيات",
+        "مهارات تواصل ممتازة"
+      ],
+      "location": "جدة، السعودية",
+      "salary": "9,000 - 14,000 ريال",
+      "company_name": "شركة البيانات الذكية",
+      "company_logo": "https://via.placeholder.com/100",
+      "posted_at": "2025-10-09T13:20:00Z",
+      "is_active": true,
+      "employment_type": "full-time",
+      "experience_level": "mid",
+      "skills": ["SQL", "Python", "Power BI", "Data Analysis", "Statistics"],
+      "applicants_count": 38
+    },
+    {
+      "id": "7",
+      "title": "مهندس DevOps",
+      "description": "نبحث عن مهندس DevOps للعمل على أتمتة عمليات النشر وإدارة البنية التحتية السحابية. يجب أن يكون لديك خبرة في AWS أو Azure وأدوات CI/CD.",
+      "requirements": [
+        "خبرة 3+ سنوات في DevOps",
+        "إتقان AWS أو Azure",
+        "خبرة في Docker و Kubernetes",
+        "معرفة بـ CI/CD (Jenkins, GitLab CI)",
+        "خبرة في Infrastructure as Code (Terraform)",
+        "معرفة بـ Monitoring Tools (Prometheus, Grafana)"
+      ],
+      "location": "الرياض، السعودية",
+      "salary": "14,000 - 19,000 ريال",
+      "company_name": "شركة الحوسبة السحابية",
+      "company_logo": "https://via.placeholder.com/100",
+      "posted_at": "2025-10-10T08:00:00Z",
+      "is_active": true,
+      "employment_type": "full-time",
+      "experience_level": "senior",
+      "skills": ["AWS", "Docker", "Kubernetes", "Terraform", "CI/CD"],
+      "applicants_count": 22
+    },
+    {
+      "id": "8",
+      "title": "مطور Frontend - React",
+      "description": "انضم إلى فريقنا كمطور Frontend للعمل على بناء واجهات مستخدم تفاعلية باستخدام React. نحن نبحث عن شخص مبدع ولديه شغف بتجربة المستخدم.",
+      "requirements": [
+        "خبرة 2+ سنوات في React",
+        "إتقان JavaScript و TypeScript",
+        "خبرة في Redux و Context API",
+        "معرفة بـ HTML5 و CSS3",
+        "خبرة في Responsive Design",
+        "معرفة بـ Testing (Jest, React Testing Library)"
+      ],
+      "location": "عن بُعد",
+      "salary": "7,000 - 11,000 ريال",
+      "company_name": "استوديو الويب الحديث",
+      "company_logo": "https://via.placeholder.com/100",
+      "posted_at": "2025-10-10T12:30:00Z",
+      "is_active": true,
+      "employment_type": "remote",
+      "experience_level": "mid",
+      "skills": ["React", "JavaScript", "TypeScript", "Redux", "CSS3"],
+      "applicants_count": 64
+    }
+  ],
+  "meta": {
+    "total": 8,
+    "page": 1,
+    "limit": 20
+  }
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1",
+    "title": "Flutter للمبتدئين",
+    "description": "تعلم Flutter من الصفر وابنِ تطبيقك الأول. يغطي هذا الكورس أساسيات Dart، Widgets، State Management، والتعامل مع APIs. مناسب للمبتدئين تماماً بدون خبرة سابقة.",
+    "level": "مبتدئ",
+    "duration": "10 ساعات",
+    "price": 49.99,
+    "imageUrl": "https://via.placeholder.com/400x250/0052CC/FFFFFF?text=Flutter+Course",
+    "isEnrolled": false
+  },
+  {
+    "id": "2",
+    "title": "أساسيات تصميم UI/UX",
+    "description": "أتقن التفكير التصميمي والنماذج الأولية باستخدام Figma. تعلم كيفية إنشاء واجهات مستخدم جذابة وتجربة مستخدم سلسة. يشمل مشاريع عملية وأمثلة واقعية.",
+    "level": "متوسط",
+    "duration": "8 ساعات",
+    "price": 39.99,
+    "imageUrl": "https://via.placeholder.com/400x250/36B37E/FFFFFF?text=UI/UX+Design",
+    "isEnrolled": false
+  },
+  {
+    "id": "3",
+    "title": "الذكاء الاصطناعي والتعلم الآلي",
+    "description": "مقدمة شاملة للذكاء الاصطناعي والتعلم الآلي باستخدام Python. تعلم خوارزميات ML الأساسية، Neural Networks، وكيفية بناء نماذج ذكية. يتطلب معرفة أساسية بالبرمجة.",
+    "level": "متقدم",
+    "duration": "15 ساعة",
+    "price": 79.99,
+    "imageUrl": "https://via.placeholder.com/400x250/FF5630/FFFFFF?text=AI+%26+ML",
+    "isEnrolled": false
+  },
+  {
+    "id": "4",
+    "title": "تحليل البيانات باستخدام Python",
+    "description": "تعلم كيفية تحليل البيانات واستخراج رؤى قيمة باستخدام Pandas، NumPy، وMatplotlib. يشمل دراسات حالة واقعية ومشاريع عملية في تحليل البيانات.",
+    "level": "متوسط",
+    "duration": "12 ساعة",
+    "price": 59.99,
+    "imageUrl": "https://via.placeholder.com/400x250/00B8D9/FFFFFF?text=Data+Analysis",
+    "isEnrolled": false
+  },
+  {
+    "id": "5",
+    "title": "التسويق الرقمي الحديث",
+    "description": "استراتيجيات التسويق الرقمي الفعالة لعام 2024. تعلم SEO، Social Media Marketing، Content Marketing، وGoogle Ads. مناسب لرواد الأعمال والمسوقين.",
+    "level": "مبتدئ",
+    "duration": "6 ساعات",
+    "price": 34.99,
+    "imageUrl": "https://via.placeholder.com/400x250/FFAB00/FFFFFF?text=Digital+Marketing",
+    "isEnrolled": false
+  }
+]

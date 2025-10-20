@@ -1,0 +1,43 @@
+# Changelog
+
+All notable changes to this project will be documented in this file.
+
+## [1.0.0] - 2025-10-20
+
+### Added
+- ✅ Core Setup with Clean Architecture
+- ✅ BLoC Pattern for State Management
+- ✅ Theme & UI Components (Dark Mode, RTL Support)
+- ✅ Auth Feature (Login, Register, Logout)
+- ✅ Jobs Feature (List, Search, Filter, Details, Apply)
+- ✅ Courses Feature (List, Details, Enroll)
+- ✅ Profile Feature (View, Edit)
+- ✅ Main Layout with Dynamic Navigation
+- ✅ Mock Data Integration
+- ✅ Dependency Injection (GetIt)
+- ✅ Secure Storage for Tokens
+- ✅ Form Validation
+- ✅ Error Handling
+- ✅ Network Layer (Dio)
+- ✅ Freezed Models
+- ✅ Custom Widgets Library
+
+### Coming Soon
+- 🟨 Consultations Feature (Ready but disabled)
+- 🟨 Backend API Integration
+- 🟨 Push Notifications
+- 🟨 File Upload
+- 🟨 Employer Dashboard
+- 🟨 Admin Panel
+- 🟨 AI Assistant
+- 🟨 Multi-language Support
+- 🟨 Unit & Widget Tests
+
+---
+
+## Version Format
+
+[MAJOR.MINOR.PATCH]
+- MAJOR: Incompatible API changes
+- MINOR: Add functionality (backwards compatible)
+- PATCH: Bug fixes (backwards compatible)
