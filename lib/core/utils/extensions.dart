@@ -173,8 +173,8 @@ extension BuildContextExtensions on BuildContext {
     );
   }
 
-  Future<T?> pushReplacement<T>(Widget page) {
-    return Navigator.of(this).pushReplacement<T>(
+  Future<T?> pushReplacement<T>(Widget page) async {
+    return Navigator.of(this).pushReplacement<T, dynamic>(
       MaterialPageRoute(builder: (_) => page),
     );
   }

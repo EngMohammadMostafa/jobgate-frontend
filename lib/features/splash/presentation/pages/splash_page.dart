@@ -3,7 +3,8 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../../../../core/constants/storage_constants.dart';
 import '../../../../core/theme/app_colors.dart';
 import '../../../../core/theme/app_text_styles.dart';
-import '../../../onboarding/presentation/pages/onboarding_page.dart';
+import '../../../onboarding/presentation/pages/onboarding_page.dart'
+    hide StorageConstants, AppColors;
 import '../../../auth/presentation/pages/login_page.dart';
 
 /// شاشة البداية (Splash Screen)
@@ -14,7 +15,8 @@ class SplashPage extends StatefulWidget {
   State<SplashPage> createState() => _SplashPageState();
 }
 
-class _SplashPageState extends State<SplashPage> with SingleTickerProviderStateMixin {
+class _SplashPageState extends State<SplashPage>
+    with SingleTickerProviderStateMixin {
   late AnimationController _animationController;
   late Animation<double> _fadeAnimation;
   late Animation<double> _scaleAnimation;
@@ -56,7 +58,8 @@ class _SplashPageState extends State<SplashPage> with SingleTickerProviderStateM
 
     // التحقق من حالة Onboarding
     final prefs = await SharedPreferences.getInstance();
-    final hasSeenOnboarding = prefs.getBool(StorageConstants.onboardingCompleted) ?? false;
+    final hasSeenOnboarding =
+        prefs.getBool(StorageConstants.onboardingCompleted) ?? false;
 
     if (!mounted) return;
 
@@ -78,7 +81,7 @@ class _SplashPageState extends State<SplashPage> with SingleTickerProviderStateM
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: AppColors.primary,
+      backgroundColor: const Color.fromARGB(255, 255, 255, 255),
       body: Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
@@ -88,25 +91,10 @@ class _SplashPageState extends State<SplashPage> with SingleTickerProviderStateM
               opacity: _fadeAnimation,
               child: ScaleTransition(
                 scale: _scaleAnimation,
-                child: Container(
-                  width: 120,
-                  height: 120,
-                  decoration: BoxDecoration(
-                    color: AppColors.surface,
-                    borderRadius: BorderRadius.circular(30),
-                    boxShadow: [
-                      BoxShadow(
-                        color: Colors.black.withOpacity(0.2),
-                        blurRadius: 20,
-                        offset: const Offset(0, 10),
-                      ),
-                    ],
-                  ),
-                  child: const Icon(
-                    Icons.work_outline,
-                    size: 60,
-                    color: AppColors.primary,
-                  ),
+                child: Image.asset(
+                  'assets/images/logo.png',
+                  width: 170,
+                  height: 170,
                 ),
               ),
             ),
@@ -118,7 +106,7 @@ class _SplashPageState extends State<SplashPage> with SingleTickerProviderStateM
               child: Text(
                 'Job Gate',
                 style: AppTextStyles.displayMedium.copyWith(
-                  color: AppColors.textLight,
+                  color: AppColors.primary,
                   fontWeight: FontWeight.bold,
                 ),
               ),
@@ -131,7 +119,7 @@ class _SplashPageState extends State<SplashPage> with SingleTickerProviderStateM
               child: Text(
                 'بوابتك نحو الوظيفة المثالية',
                 style: AppTextStyles.bodyLarge.copyWith(
-                  color: AppColors.textLight.withOpacity(0.9),
+                  color: AppColors.primary.withOpacity(0.9),
                 ),
               ),
             ),
@@ -144,7 +132,7 @@ class _SplashPageState extends State<SplashPage> with SingleTickerProviderStateM
                 width: 40,
                 height: 40,
                 child: CircularProgressIndicator(
-                  valueColor: AlwaysStoppedAnimation<Color>(AppColors.textLight),
+                  valueColor: AlwaysStoppedAnimation<Color>(AppColors.primary),
                   strokeWidth: 3,
                 ),
               ),

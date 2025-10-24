@@ -4,6 +4,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../../../../core/constants/storage_constants.dart';
 import '../../../../core/theme/app_colors.dart';
 import '../../../../core/theme/app_text_styles.dart';
+import '../../../../core/widgets/animated_background.dart';
 import '../../../auth/presentation/pages/login_page.dart';
 import '../../../auth/presentation/widgets/primary_button.dart';
 
@@ -22,21 +23,24 @@ class _OnboardingPageState extends State<OnboardingPage> {
 
   final List<OnboardingItem> _onboardingItems = [
     OnboardingItem(
-      icon: Icons.work_outline,
+      imagePath: 'assets/images/onbor1.png',
       title: 'اكتشف آلاف الوظائف',
-      description: 'تصفح مئات الوظائف المتاحة في مختلف المجالات والتخصصات واعثر على الوظيفة المثالية لك',
+      description:
+          'استكشف آلاف الوظائف في مختلف القطاعات، واختر ما يناسب خبراتك وطموحك بخطوات بسيطة وسريعة',
       color: AppColors.primary,
     ),
     OnboardingItem(
-      icon: Icons.school_outlined,
+      imagePath: 'assets/images/onbor2.png',
       title: 'طور مهاراتك',
-      description: 'احصل على دورات تدريبية متخصصة لتطوير مهاراتك وزيادة فرصك في الحصول على وظيفة أفضل',
+      description:
+          'انضم إلى دورات تدريبية احترافية تساعدك على بناء مهارات جديدة وتحسين سيرتك الذاتية',
       color: AppColors.accent,
     ),
     OnboardingItem(
-      icon: Icons.people_outline,
+      imagePath: 'assets/images/onbor3.png',
       title: 'استشارات مهنية',
-      description: 'احجز جلسات استشارية مع خبراء في مجالك للحصول على نصائح مهنية قيمة',
+      description:
+          'تواصل مع خبراء واستشاريين في مجالك، واحصل على نصائح ذكية تساعدك في تطوير مسارك المهني بثقة',
       color: AppColors.info,
     ),
   ];
@@ -85,94 +89,93 @@ class _OnboardingPageState extends State<OnboardingPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: SafeArea(
-        child: Column(
-          children: [
-            // Skip Button
-            Align(
-              alignment: Alignment.topLeft,
-              child: TextButton(
-                onPressed: _skipOnboarding,
-                child: Text(
-                  'تخطي',
-                  style: AppTextStyles.labelMedium,
+      body: AnimatedBackground(
+        child: SafeArea(
+          child: Column(
+            children: [
+              // Skip Button
+              Align(
+                alignment: Alignment.topLeft,
+                child: TextButton(
+                  onPressed: _skipOnboarding,
+                  child: Text('تخطي', style: AppTextStyles.labelMedium),
                 ),
               ),
-            ),
 
-            // PageView
-            Expanded(
-              child: PageView.builder(
-                controller: _pageController,
-                onPageChanged: (index) {
-                  setState(() {
-                    _currentPage = index;
-                  });
-                },
-                itemCount: _onboardingItems.length,
-                itemBuilder: (context, index) {
-                  return _buildOnboardingItem(_onboardingItems[index]);
-                },
+              // PageView
+              Expanded(
+                child: PageView.builder(
+                  controller: _pageController,
+                  onPageChanged: (index) {
+                    setState(() {
+                      _currentPage = index;
+                    });
+                  },
+                  itemCount: _onboardingItems.length,
+                  itemBuilder: (context, index) {
+                    return _buildOnboardingItem(_onboardingItems[index]);
+                  },
+                ),
               ),
-            ),
 
-            // Page Indicators
-            Row(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: List.generate(
-                _onboardingItems.length,
-                (index) => _buildPageIndicator(index),
+              // Page Indicators
+              Row(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: List.generate(
+                  _onboardingItems.length,
+                  (index) => _buildPageIndicator(index),
+                ),
               ),
-            ),
-            const SizedBox(height: 32),
+              const SizedBox(height: 32),
 
-            // Action Buttons
-            Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 24),
-              child: Column(
-                children: [
-                  if (_currentPage == _onboardingItems.length - 1)
-                    PrimaryButton(
-                      text: 'ابدأ الآن',
-                      onPressed: _completeOnboarding,
-                    )
-                  else
-                    Row(
-                      children: [
-                        Expanded(
-                          child: OutlinedButton(
-                            onPressed: () {
-                              _autoScrollTimer?.cancel();
-                              _pageController.previousPage(
-                                duration: const Duration(milliseconds: 400),
-                                curve: Curves.easeInOut,
-                              );
-                              _startAutoScroll();
-                            },
-                            child: const Text('السابق'),
+              // Action Buttons
+              Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 24),
+                child: Column(
+                  children: [
+                    if (_currentPage == _onboardingItems.length - 1)
+                      PrimaryButton(
+                        text: 'ابدأ الآن',
+                        onPressed: _completeOnboarding,
+                      )
+                    else
+                      Row(
+                        children: [
+                          Expanded(
+                            child: OutlinedButton(
+                              onPressed: () {
+                                _autoScrollTimer?.cancel();
+                                _pageController.previousPage(
+                                  duration: const Duration(milliseconds: 400),
+                                  curve: Curves.easeInOut,
+                                );
+                                _startAutoScroll();
+                              },
+                              child: const Text('السابق'),
+                            ),
                           ),
-                        ),
-                        const SizedBox(width: 16),
-                        Expanded(
-                          child: PrimaryButton(
-                            text: 'التالي',
-                            onPressed: () {
-                              _autoScrollTimer?.cancel();
-                              _pageController.nextPage(
-                                duration: const Duration(milliseconds: 400),
-                                curve: Curves.easeInOut,
-                              );
-                              _startAutoScroll();
-                            },
+                          const SizedBox(width: 16),
+                          Expanded(
+                            child: PrimaryButton(
+                              text: 'التالي',
+                              onPressed: () {
+                                _autoScrollTimer?.cancel();
+                                _pageController.nextPage(
+                                  duration: const Duration(milliseconds: 400),
+                                  curve: Curves.easeInOut,
+                                );
+                                _startAutoScroll();
+                              },
+                            ),
                           ),
-                        ),
-                      ],
-                    ),
-                ],
+                        ],
+                      ),
+                  ],
+                ),
               ),
-            ),
-            const SizedBox(height: 32),
-          ],
+              const SizedBox(height: 32),
+            ],
+          ),
         ),
       ),
     );
@@ -184,18 +187,26 @@ class _OnboardingPageState extends State<OnboardingPage> {
       child: Column(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          // Icon
+          // Image
           Container(
-            width: 140,
-            height: 140,
             decoration: BoxDecoration(
-              color: item.color.withOpacity(0.1),
               shape: BoxShape.circle,
+              boxShadow: [
+                BoxShadow(
+                  color: Colors.blue.withOpacity(0.3),
+                  blurRadius: 20,
+                  spreadRadius: 5,
+                  offset: const Offset(0, 10),
+                ),
+              ],
             ),
-            child: Icon(
-              item.icon,
-              size: 80,
-              color: item.color,
+            child: ClipOval(
+              child: Image.asset(
+                item.imagePath,
+                height: 350,
+                width: 350,
+                fit: BoxFit.cover,
+              ),
             ),
           ),
           const SizedBox(height: 48),
@@ -237,13 +248,13 @@ class _OnboardingPageState extends State<OnboardingPage> {
 
 /// نموذج عنصر Onboarding
 class OnboardingItem {
-  final IconData icon;
+  final String imagePath;
   final String title;
   final String description;
   final Color color;
 
   OnboardingItem({
-    required this.icon,
+    required this.imagePath,
     required this.title,
     required this.description,
     required this.color,
